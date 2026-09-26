@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Samjhana Thapa 👋
+# Hi, I'm Prakash Thapa 👋
 
 **Full-Stack Developer | Python & Django Enthusiast**
 
