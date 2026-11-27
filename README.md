@@ -4,9 +4,9 @@
 
 **Full-Stack Developer | Python & Django Enthusiast**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-samjhanathapa617.com.np-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samjhanathapa617.com.np)
+[![Portfolio](https://img.shields.io/badge/Portfolio-prakashthapa617.com.np-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prakashthapa617.com.np)
 [![GitHub](https://img.shields.io/badge/GitHub-Prakash617-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prakash617)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@samjhanathapa617.com.np)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@prakashthapa617.com.np)
 
 </div>
 
